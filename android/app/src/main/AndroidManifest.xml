@@ -25,7 +25,7 @@
         android:foregroundServiceType="location" />
         <meta-data
      android:name="com.google.android.geo.API_KEY"
-     android:value="AIzaSyBslclXqytdDcOwzY72vQmKHtr5v-w8C_0"/>
+     android:value=""/>
       <activity
         android:name=".MainActivity"
         android:label="@string/app_name"
